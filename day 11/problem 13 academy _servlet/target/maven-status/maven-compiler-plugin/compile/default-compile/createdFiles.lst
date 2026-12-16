@@ -1,0 +1,5 @@
+academy\web\StudentListServlet.class
+academy\dao\StudentDAO.class
+academy\web\RegisterStudentServlet.class
+academy\config\Database.class
+academy\model\Student.class
