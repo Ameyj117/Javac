@@ -1,0 +1,8 @@
+academy\web\StudentDeleteServlet.class
+academy\web\StudentFormServlet.class
+academy\model\Student.class
+academy\web\StudentListServlet.class
+academy\dao\StudentDAO.class
+academy\web\RegisterStudentServlet.class
+academy\web\StudentUpdateServlet.class
+academy\config\Database.class
