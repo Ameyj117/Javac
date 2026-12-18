@@ -1,0 +1,6 @@
+com\techforge\studentapi\repository\StudentRepository.class
+com\techforge\studentapi\service\StudentService.class
+com\techforge\studentapi\controller\StudentController.class
+com\techforge\studentapi\dto\StudentRequest.class
+com\techforge\studentapi\StudentApiApplication.class
+com\techforge\studentapi\model\Student.class
